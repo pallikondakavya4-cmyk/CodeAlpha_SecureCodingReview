@@ -1,0 +1,46 @@
+Secure Coding Review
+
+Program Name: vulnerable_login.py
+
+Vulnerability 1:
+Hardcoded Username and Password
+Risk:
+Anyone who can read the source code knows the login credentials.
+
+Recommendation:
+Store credentials securely in a database and hash passwords.
+
+-------------------------------------------------
+
+Vulnerability 2:
+Plain Text Password
+Risk:
+Passwords are stored and compared in plain text.
+
+Recommendation:
+Use password hashing such as bcrypt.
+
+-------------------------------------------------
+
+Vulnerability 3:
+No Input Validation
+Risk:
+The program accepts any input without validation.
+
+Recommendation:
+Validate and sanitize all user inputs.
+
+-------------------------------------------------
+
+Vulnerability 4:
+No Login Attempt Limit
+Risk:
+An attacker can try unlimited passwords (brute-force attack).
+
+Recommendation:
+Limit login attempts and temporarily lock the account after several failed attempts.
+
+-------------------------------------------------
+
+Conclusion:
+The program contains multiple security vulnerabilities. Implementing secure password storage, input validation, and login protection significantly improves the application's security.
